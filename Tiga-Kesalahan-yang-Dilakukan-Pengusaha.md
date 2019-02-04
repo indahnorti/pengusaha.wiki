@@ -4,9 +4,10 @@ Merancang strategi membutuhkan waktu dan pemikiran, jadi pemilik harus bersabar 
 
 Profesor dan penulis Harvard, Michael Porter, mengatakan strategi harus unik. Dia kemudian menyebutkan strategi itu:
 
-dengan konsensus adalah strategi yang buruk
-bukan kompromi; itu kejelasan
-adalah tentang pilihan
-membutuhkan serangkaian keunikan untuk membantu membedakan Anda dari pesaing
+* dengan konsensus adalah strategi yang buruk
+* bukan kompromi; itu kejelasan
+* adalah tentang pilihan
+* membutuhkan serangkaian keunikan untuk membantu membedakan Anda dari pesaing
+
 Porter kemudian menambahkan bahwa kurang dari 25% perusahaan memiliki strategi yang jelas.
 More About Pengusaha "[Tjandra Limanjaya](http://helfordriver.org/kapal-pesiar-di-celukan-bawang-bali-jadi-target-tjandra-limanjaya/)"
